@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/eosbuild-landing/static/css/main.59b8ddd3.css",
+    "main.js": "/eosbuild-landing/static/js/main.ead4a05e.js",
+    "static/js/453.3c475253.chunk.js": "/eosbuild-landing/static/js/453.3c475253.chunk.js",
+    "index.html": "/eosbuild-landing/index.html",
+    "main.59b8ddd3.css.map": "/eosbuild-landing/static/css/main.59b8ddd3.css.map",
+    "main.ead4a05e.js.map": "/eosbuild-landing/static/js/main.ead4a05e.js.map",
+    "453.3c475253.chunk.js.map": "/eosbuild-landing/static/js/453.3c475253.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59b8ddd3.css",
+    "static/js/main.ead4a05e.js"
+  ]
+}
