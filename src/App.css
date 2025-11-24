@@ -1,0 +1,576 @@
+* {
+
+margin: 0;
+
+padding: 0;
+
+box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+
+  background-color: #000000;
+ 
+  background-color: #000000;
+  
+  color: #ffffff;
+
+}
+
+.App {
+
+min-height: 100vh;
+
+}
+
+.navbar {
+
+ background-color: #0a0a0a;
+
+ border-bottom: 1px solid #1a1a1a;
+
+ padding: 20px 0;
+
+ position: sticky;
+
+ top: 0;
+
+ z-index: 100;
+
+}
+
+.nav-container {
+
+max-width: 1200px;
+
+margin: 0 auto;
+
+padding: 0 24px;
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+}
+
+.logo {
+ 
+  font-size: 24px;
+
+  font-weight: bold;
+  
+  color: #ffffff;
+
+}
+
+.nav-links {
+
+ display: flex;
+
+ gap: 32px;
+
+}
+
+.nav-links a {
+
+ color: #9ca3af;
+
+ text-decoration: none;
+
+ font-size: 16px;
+
+ transition: color 0.3s;
+
+}
+
+.nav-links a:hover {
+
+ color: #ffffff;
+
+}
+
+.nav-cta {
+
+background-color: #1e3a8a;
+
+color: #ffffff;
+
+border: none;
+
+padding: 12px 24px;
+
+border-radius: 6px;
+
+font-size: 16px;
+
+cursor: pointer;
+
+transition: background-color 0.3s;
+
+}
+
+.nav-cta:hover {
+  background-color: #1e40af;
+}
+
+
+.hero {
+ 
+  min-height: 80vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  padding: 80px 24px;
+
+  background-color: #000000;
+
+
+}
+
+.hero h1 {
+
+   font-size: 48px;
+
+   font-weight: bold;
+
+   margin-bottom: 24px;
+
+   max-width: 800px;
+
+
+}
+
+.hero p {
+
+ font-size: 20px;
+
+ color: #9ca3af;
+
+ margin-bottom: 32px;
+
+ max-width: 600px;
+
+
+
+}
+
+.hero-cta {
+ 
+  background-color: #1e3a8a;
+
+  color: #ffffff;
+
+  border: none;
+
+  padding: 16px 40px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  cursor: pointer;
+  
+  transition: all 0.3s;
+
+}
+
+.hero-cta:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
+
+.features {
+
+  padding: 100px 24px;
+
+  background-color: #0a0a0a;
+
+  text-align: center;
+
+
+}
+
+.features h2 {
+
+ font-size: 36px;
+
+ font-weight: bold;
+
+ margin-bottom: 16px;
+
+}
+
+.features-subtitle {
+
+font-size: 18px;
+
+color: #9ca3af;
+
+margin-bottom: 64px;
+
+}
+
+.features-grid {
+
+max-width: 1200px;
+
+margin: 0 auto;
+
+display: grid;
+
+grid-template-columns: repeat(3, 1fr);
+
+gap: 32px;
+
+}
+
+.feature-card {
+
+  background-color: #1a1a1a;
+
+  padding: 40px 32px;
+
+  border-radius: 12px;
+
+  border: 1px solid #0a1628;
+
+  transition: transform 0.3s;
+
+}
+
+.feature-card:hover {
+
+  transform: translateY(-4px);
+
+}
+
+.feature-card h3 {
+
+ font-size: 24px;
+
+ margin-bottom: 12px;
+
+ font-weight: 600px;
+
+}
+
+.feature-card p {
+
+ font-size: 16px;
+
+ color: #9ca3af;
+
+ line-height: 1.6;
+
+}
+
+.pricing {
+  padding: 100px 24px;
+
+  background-color: #000000;
+
+  text-align: center;
+}
+
+.pricing h2 {
+  font-size: 36px;
+
+  font-weight: bold;
+
+  margin-bottom: 16px;
+}
+
+.pricing-subtitle {
+  font-size: 18px;
+
+  color: #9ca3af;
+
+  margin-bottom: 64px;
+}
+
+.pricing-grid {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  margin-top: 80px; 
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 32px;
+}
+
+.pricing-card {
+  background-color: #0a0a0a;
+
+  padding: 48px 32px;
+
+  border-radius: 12px;
+
+  border: 1px solid #1a1a1a;
+
+  position: relative;
+
+  transition: transform 0.3s;
+}
+
+.pricing-card:hover {
+
+  transform: translateY(-4px);
+}
+.pricing-card h3 {
+  font-size: 24px;
+
+  margin-bottom: 16px;
+
+  font-weight: 600;
+}
+
+.price {
+  font-size: 48px;
+
+  font-weight: bold;
+
+  color: #ffffff;
+
+  margin-bottom: 16px;
+}
+
+.price span {
+  font-size: 18px;
+
+  color: #9ca3af;
+
+  font-weight: normal;
+}
+.pricing-card p {
+
+  color: #9ca3af;
+
+  margin-bottom: 32px;
+
+  font-size: 16px;
+
+}
+
+.features-list {
+
+  list-style: none;
+
+  text-align: left;
+
+  margin-bottom: 32px;
+}
+
+.features-list li {
+
+  padding: 12px 0;
+
+  color: #9ca3af;
+
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.features-list li:before {
+
+  content: "✓ ";
+
+  color: #3b82f6;
+
+  font-weight: bold;
+
+  margin-right: 8px;
+}
+
+.pricing-btn {
+
+  width: 100%;
+  
+  background-color: #1e3a8a;
+
+  color: #ffffff;
+
+  border: none;
+
+  padding: 16px;
+
+  border-radius: 16px;
+
+  font-size: 16px;
+
+  font-weight: 600px;
+
+  cursor: pointer;
+
+ transition: all 0.3s;
+}
+
+.pricing-btn:hover {
+
+  background-color: #1e40af;
+
+  transform: scale(1.05);
+
+}
+ .featured {
+
+  border: 2px solid #1e3a8a;
+
+  transform: scale(1.05);
+
+ }
+
+.popular-badge {
+
+ position: absolute;
+
+ top: -12px;
+
+ left: 50%;
+
+ transform: translateX(-50%);
+
+ background-color: #1e3a8a;
+
+ color: #ffffff;
+
+ padding: 6px 16px;
+
+ border-radius: 20px;
+
+ font-size: 12px;
+
+ font-weight: 600;
+
+}
+
+.footer {
+  background-color: #0a0a0a;
+
+  padding: 80px 24px 32px;
+
+  border-top: 1px solid #1a1a1a;
+}
+
+.footer-container {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 48px;
+}
+
+.footer-bottom {
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding-top: 32px;
+
+  border-top: 1px solid #1a1a1a;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.footer-bottom p {
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+.social-links {
+
+  display: flex;
+
+  gap: 24px;
+}
+
+
+.social-links a {
+
+  color: #9ca3af;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+
+  color: #ffffff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+
+    display: none;
+  }
+
+  .hero h1 {
+
+    font-size: 32px;
+  }
+
+  .hero p {
+
+    font-size: 18px;
+  }
+
+  .features-grid,
+  .pricing-grid {
+
+    grid-template-columns: 1fr;
+  }
+
+  .featured {
+
+    transform: scale(1);
+  }
+
+  .footer-container {
+
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .footer-links {
+
+    flex-direction: column;
+    
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+}
